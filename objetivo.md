@@ -1,1 +1,0 @@
-Obj-01 gestionar plataforma de contenido propio
