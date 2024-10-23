@@ -2,7 +2,7 @@
 
 ### Obj-01: Recabación y gestión de datos descentralizada
 - **Descripción**: Implementar mecanismos que permitan la recolección de datos desde el momento en que los usuarios interactúan con la plataforma. Todos los datos deberán ser almacenados de manera segura y descentralizada, garantizando la privacidad y transparencia.
-- **Ejemplo**: Utilizar tecnologías como IPFS o bases de datos descentralizadas (p.ej., OrbitDB) para almacenar y gestionar datos sin necesidad de servidores centralizados.
+
 
 ### Obj-02: Control del usuario sobre sus datos
 - **Descripción**: El sistema debe garantizar que los usuarios tengan control total sobre los datos que generan, incluidos sus contenidos, interacciones y metadatos, proporcionando opciones para gestionar permisos y visibilidad.
