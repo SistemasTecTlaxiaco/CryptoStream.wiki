@@ -66,7 +66,10 @@ Más allá del desarrollo técnico, este proyecto también tiene un objetivo edu
 
 ## REGISTRO DE LA BILLETERA:
 
-1. Primero, localizamos e instalamos la extensión necesaria.  
+1. Primero, localizamos e instalamos la extensión necesaria. 
+![image](https://github.com/user-attachments/assets/c2e8b8e0-841f-4af1-b3e5-9da7484a8215)
+
+ 
 2. Después, le damos en **añadir al navegador** para agregar la extensión a nuestro navegador.  
 3. Posteriormente, tenemos que registrarnos, y si no, por lo tanto, creamos una nueva billetera.  
 4. Luego, se crea una contraseña y se confirma.  
