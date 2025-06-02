@@ -111,7 +111,7 @@ Más allá del desarrollo técnico, este proyecto también tiene un objetivo edu
 
 ## CONEXIÓN CON EL FRONTEND:
 
-1. A continuación empezamos por la conexión en la parte de Frontend con javaScript
+1. A continuación empezamos por la conexión con freigther en javaScript
   
 ![image](https://github.com/user-attachments/assets/97b1290a-386d-486e-af39-fd2215ec301c)
 
