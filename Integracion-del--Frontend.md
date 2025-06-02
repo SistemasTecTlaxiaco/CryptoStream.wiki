@@ -134,13 +134,16 @@ Más allá del desarrollo técnico, este proyecto también tiene un objetivo edu
 
  ![image](https://github.com/user-attachments/assets/f15dc7dd-9d63-47b6-89af-4585f65f376c)
 
-7. visualizamos otro video subido
+7. visualizamos otro video subido , que también tiene las opciones de eliminar y editar 
 
  ![image](https://github.com/user-attachments/assets/3f3ec1b8-56a0-4b7d-b0cc-8de514fd864d)
 
 8. nos visualiza el video subido
 
  ![image](https://github.com/user-attachments/assets/d3e8fc7f-8420-478a-9fea-d6c63f506f54)
+
+
+
 
 
 
