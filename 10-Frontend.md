@@ -66,19 +66,20 @@ Más allá del desarrollo técnico, este proyecto también tiene un objetivo edu
 
 ## REGISTRO DE LA BILLETERA:
 
-Primero, localizamos e instalamos la extensión necesaria.  
-Después, le damos en **añadir al navegador** para agregar la extensión a nuestro navegador.  
-Posteriormente, tenemos que registrarnos, y si no, por lo tanto, creamos una nueva billetera.  
-Luego, se crea una contraseña y se confirma.  
-Enseguida, se activa la parte de recuperación, por si existe el caso de olvidar la contraseña.  
-Mientras seguimos con el proceso, nos muestra palabras semilla y tenemos que guardarlas.  
-Después de seleccionar las palabras semilla, ahora nos pide ingresarlas en orden para verificar que coincidan.  
-Después, se muestra el mensaje de que se ha creado correctamente una cuenta en la billetera.  
-Posteriormente, se puede apreciar la billetera sin fondos aún, pero en una red que no es la de pruebas.  
-Luego, se cambia la billetera a la red de prueba, que es **Testnet**.  
-Ahora, nos proporciona cuál es nuestra cuenta.  
-Se le agrega fondos a nuestra cuenta en el laboratorio de Stellar, en la parte de **Cuenta → Cuenta de fondos**, agregamos el código que nos dio en el paso anterior y le damos en **Obtener lúmenes**.  
-Finalmente, verificamos en la billetera y se debe mostrar que ya tenemos lúmenes de fondos.
+1. Primero, localizamos e instalamos la extensión necesaria.  
+2. Después, le damos en **añadir al navegador** para agregar la extensión a nuestro navegador.  
+3. Posteriormente, tenemos que registrarnos, y si no, por lo tanto, creamos una nueva billetera.  
+4. Luego, se crea una contraseña y se confirma.  
+5. Enseguida, se activa la parte de recuperación, por si existe el caso de olvidar la contraseña.  
+6. Mientras seguimos con el proceso, nos muestra palabras semilla y tenemos que guardarlas.  
+7. Después de seleccionar las palabras semilla, ahora nos pide ingresarlas en orden para verificar que coincidan.  
+8. Después, se muestra el mensaje de que se ha creado correctamente una cuenta en la billetera.  
+9. Posteriormente, se puede apreciar la billetera sin fondos aún, pero en una red que no es la de pruebas.  
+10. Luego, se cambia la billetera a la red de prueba, que es **Testnet**.  
+11. Ahora, nos proporciona cuál es nuestra cuenta.  
+12. Se le agrega fondos a nuestra cuenta en el laboratorio de Stellar, en la parte de **Cuenta → Cuenta de fondos**, agregamos el código que nos dio en el paso anterior y le damos en **Obtener lúmenes**.  
+13. Finalmente, verificamos en la billetera y se debe mostrar que ya tenemos lúmenes de fondos.
+
 
 
 ## CONEXIÓN CON EL FRONTEND:
