@@ -111,9 +111,13 @@ Más allá del desarrollo técnico, este proyecto también tiene un objetivo edu
 
 ## CONEXIÓN CON EL FRONTEND:
 
-1. A continuación empezamos por la conexión.
+1. A continuación empezamos por la conexión en la parte de Frontend con javaScript
   
 2. Posteriormente, se crea un formulario sobre un card y utilizamos inputs para ingresar los datos, mostrándose de la siguiente forma.
+![image](https://github.com/user-attachments/assets/7bbaa56d-c767-49fb-ace0-2e1c143b3534)
+
+3. se crea una cuenta para conectar con la billetera
+
   
 3. Por último, se realizan dos transacciones de prueba.
 
