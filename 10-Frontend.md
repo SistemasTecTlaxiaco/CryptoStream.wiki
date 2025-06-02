@@ -46,5 +46,6 @@ Más allá del desarrollo técnico, este proyecto también tiene un objetivo edu
 6. Luego, instalamos lo que falta para el proyecto en Vue.  
 7. Enseguida, levantamos o empezamos a correr el proyecto que se ha creado, aclarando que este proyecto solo muestra lo básico de Vue ya que es la creación apenas.
 
-REGISTRO DE A LA BILLETERA:
-CONEXION CON EL FRONTEND:
+## Registro de la Billetera
+
+## Conexión con el Frontend
