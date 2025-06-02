@@ -70,22 +70,50 @@ Más allá del desarrollo técnico, este proyecto también tiene un objetivo edu
 ![image](https://github.com/user-attachments/assets/c2e8b8e0-841f-4af1-b3e5-9da7484a8215)
 
  
-2. Después, le damos en **añadir al navegador** para agregar la extensión a nuestro navegador.  
-3. Posteriormente, tenemos que registrarnos, y si no, por lo tanto, creamos una nueva billetera.  
-4. Luego, se crea una contraseña y se confirma.  
+2. Después, le damos en **añadir al navegador** para agregar la extensión a nuestro navegador. 
+![image](https://github.com/user-attachments/assets/6fa9930b-f705-4e35-98d6-7ca0abcae094)
+ 
+3. Posteriormente, tenemos que registrarnos, y si no, por lo tanto, creamos una nueva billetera. 
+![image](https://github.com/user-attachments/assets/5d83aeb0-2842-42ec-988f-4be90f505f82)
+ 
+
+4. Luego, se crea una contraseña y se confirma. 
+![image](https://github.com/user-attachments/assets/a63f3541-aa5e-4769-afbd-5ce52cd53c9a)
+ 
 5. Enseguida, se activa la parte de recuperación, por si existe el caso de olvidar la contraseña.  
+![image](https://github.com/user-attachments/assets/3327e66e-7dc6-4928-b305-3b9375cec2d4)
+
 6. Mientras seguimos con el proceso, nos muestra palabras semilla y tenemos que guardarlas.  
+![image](https://github.com/user-attachments/assets/f5460df2-9168-4bab-bb84-61ec85f2695b)
+
 7. Después de seleccionar las palabras semilla, ahora nos pide ingresarlas en orden para verificar que coincidan.  
+![image](https://github.com/user-attachments/assets/a3457923-976d-491f-a06a-9abdb559235e)
+
 8. Después, se muestra el mensaje de que se ha creado correctamente una cuenta en la billetera.  
-9. Posteriormente, se puede apreciar la billetera sin fondos aún, pero en una red que no es la de pruebas.  
+![image](https://github.com/user-attachments/assets/21cc2785-1f8b-4cad-9733-7c002bd72b8a)
+
+9. Posteriormente, se puede apreciar la billetera sin fondos aún, pero en una red que no es la de pruebas. 
+ 
+![image](https://github.com/user-attachments/assets/21066382-2842-479e-9bb3-2fd372d12c34)
+
 10. Luego, se cambia la billetera a la red de prueba, que es **Testnet**.  
+![image](https://github.com/user-attachments/assets/f90d1673-87d1-40f8-99fa-fe1ce553c529)
+
 11. Ahora, nos proporciona cuál es nuestra cuenta.  
-12. Se le agrega fondos a nuestra cuenta en el laboratorio de Stellar, en la parte de **Cuenta → Cuenta de fondos**, agregamos el código que nos dio en el paso anterior y le damos en **Obtener lúmenes**.  
+![image](https://github.com/user-attachments/assets/1f6f6859-6649-4328-9a4b-f4be12c21f0c)
+
+12. Se le agrega fondos a nuestra cuenta en el laboratorio de Stellar, en la parte de **Cuenta → Cuenta de fondos**, agregamos el código que nos dio en el paso anterior y le damos en **Obtener lúmenes**. 
+![image](https://github.com/user-attachments/assets/3632f419-6de7-479f-9b63-db2a7ac978d9)
+ 
 13. Finalmente, verificamos en la billetera y se debe mostrar que ya tenemos lúmenes de fondos.
+![image](https://github.com/user-attachments/assets/ce6dfa89-6bb7-4384-aa07-a87327c7ceb2)
+
 
 ## CONEXIÓN CON EL FRONTEND:
 
-1. A continuación empezamos por la conexión.  
-2. Posteriormente, se crea un formulario sobre un card y utilizamos inputs para ingresar los datos, mostrándose de la siguiente forma.  
+1. A continuación empezamos por la conexión.
+  
+2. Posteriormente, se crea un formulario sobre un card y utilizamos inputs para ingresar los datos, mostrándose de la siguiente forma.
+  
 3. Por último, se realizan dos transacciones de prueba.
 
