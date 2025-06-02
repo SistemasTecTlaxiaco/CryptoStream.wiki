@@ -125,16 +125,19 @@ Más allá del desarrollo técnico, este proyecto también tiene un objetivo edu
 
 
   
-5.nos vamos en la parte de mostrar transacciones
+5. nos vamos en la parte de mostrar transacciones
+
 ![image](https://github.com/user-attachments/assets/7f18a9bb-1d97-4fb6-8f2a-6cef320184e2)
 
-6.nos muestra las transacciones que hemos hecho
+6. nos muestra las transacciones que hemos hecho
+
 ![image](https://github.com/user-attachments/assets/f15dc7dd-9d63-47b6-89af-4585f65f376c)
 
 7. visualizamos otro video subido
 ![image](https://github.com/user-attachments/assets/3f3ec1b8-56a0-4b7d-b0cc-8de514fd864d)
 
 8. nos visualiza el video subido
+
 ![image](https://github.com/user-attachments/assets/d3e8fc7f-8420-478a-9fea-d6c63f506f54)
 
 
