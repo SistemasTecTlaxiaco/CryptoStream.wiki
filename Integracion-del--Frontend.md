@@ -119,26 +119,26 @@ Más allá del desarrollo técnico, este proyecto también tiene un objetivo edu
 ![image](https://github.com/user-attachments/assets/d3a29c05-ccab-4863-856a-13baa4f2564e)
 
 
-3. se crea una cuenta para conectar con la billetera
+3. Se crea una cuenta para conectar con la billetera
 ![image](https://github.com/user-attachments/assets/b03f924d-dbd8-47bc-a698-5e605b5d415b)
 
-4. se sube un video y se le asigna los XLM de cuando costara
+4. Se sube un video y se le asigna los XLM de cuando costara
  ![image](https://github.com/user-attachments/assets/5fad03e0-3b8a-4d62-a199-72b693890005)
 
   
-5. nos vamos en la parte de mostrar transacciones
+5. Nos vamos en la parte de mostrar transacciones
 
 ![image](https://github.com/user-attachments/assets/7f18a9bb-1d97-4fb6-8f2a-6cef320184e2)
 
-6. nos muestra las transacciones que hemos hecho
+6. Se muestra las transacciones que hemos hecho
 
  ![image](https://github.com/user-attachments/assets/f15dc7dd-9d63-47b6-89af-4585f65f376c)
 
-7. visualizamos otro video subido , que también tiene las opciones de eliminar y editar 
+7. Visualizamos otro video subido , que también tiene las opciones de eliminar y editar 
 
  ![image](https://github.com/user-attachments/assets/3f3ec1b8-56a0-4b7d-b0cc-8de514fd864d)
 
-8. nos visualiza el video subido
+8. Nos visualiza el video subido
 
  ![image](https://github.com/user-attachments/assets/d3e8fc7f-8420-478a-9fea-d6c63f506f54)
 
