@@ -38,6 +38,7 @@ Más allá del desarrollo técnico, este proyecto también tiene un objetivo edu
 ## CREACIÓN DEL FRONTEND:
 
 1. Como primer paso, creamos el proyecto.  
+
 2. Posteriormente, se asigna un nombre al proyecto.  
 3. Después, seleccionamos el tipo de framework.  
 4. A continuación, se muestran los comandos que debemos ejecutar, empezando por direccionar la carpeta.  
