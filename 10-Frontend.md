@@ -12,7 +12,7 @@ El propósito de esta práctica es construir una interfaz web eficiente que faci
 - GitHub  
 - Software de Soroban (Stellar)
 
-## DESCRPCION DEL PROYECYO:
+## DESCRIPCIÓN DEL PROYECYO:
 
 Este proyecto consiste en una aplicación web desarrollada con **Vue 3** y utilizando el entorno de desarrollo **Vite**, pensada para establecer comunicación con la red blockchain de **Stellar** a través de un contrato inteligente previamente desplegado. 
 
@@ -35,6 +35,15 @@ Estas funcionalidades se logran integrando:
 
 Más allá del desarrollo técnico, este proyecto también tiene un objetivo educativo: **aprender a aplicar tecnologías modernas de desarrollo web frontend en un caso real**, utilizando **blockchain pública** para ofrecer a los creadores de contenido **mayor control, transparencia y seguridad sobre sus obras digitales**.
 
-CREACION DEL FRONTEND:
+## CREACIÓN DEL FRONTEND:
+
+1. Como primer paso, creamos el proyecto.  
+2. Posteriormente, se asigna un nombre al proyecto.  
+3. Después, seleccionamos el tipo de framework.  
+4. A continuación, se muestran los comandos que debemos ejecutar, empezando por direccionar la carpeta.  
+5. Se procede a abrir el proyecto en Visual Studio Code.  
+6. Luego, instalamos lo que falta para el proyecto en Vue.  
+7. Enseguida, levantamos o empezamos a correr el proyecto que se ha creado, aclarando que este proyecto solo muestra lo básico de Vue ya que es la creación apenas.
+
 REGISTRO DE A LA BILLETERA:
 CONEXION CON EL FRONTEND:
