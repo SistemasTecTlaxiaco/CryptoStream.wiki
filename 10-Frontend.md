@@ -80,6 +80,9 @@ Más allá del desarrollo técnico, este proyecto también tiene un objetivo edu
 12. Se le agrega fondos a nuestra cuenta en el laboratorio de Stellar, en la parte de **Cuenta → Cuenta de fondos**, agregamos el código que nos dio en el paso anterior y le damos en **Obtener lúmenes**.  
 13. Finalmente, verificamos en la billetera y se debe mostrar que ya tenemos lúmenes de fondos.
 
-
-
 ## CONEXIÓN CON EL FRONTEND:
+
+1. A continuación empezamos por la conexión.  
+2. Posteriormente, se crea un formulario sobre un card y utilizamos inputs para ingresar los datos, mostrándose de la siguiente forma.  
+3. Por último, se realizan dos transacciones de prueba.
+
