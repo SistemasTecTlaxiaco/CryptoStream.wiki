@@ -113,6 +113,8 @@ Más allá del desarrollo técnico, este proyecto también tiene un objetivo edu
 
 1. A continuación empezamos por la conexión en la parte de Frontend con javaScript
   
+![image](https://github.com/user-attachments/assets/97b1290a-386d-486e-af39-fd2215ec301c)
+
 2. Posteriormente, se crea un formulario sobre un card y utilizamos inputs para ingresar los datos, mostrándose de la siguiente forma.
 ![image](https://github.com/user-attachments/assets/d3a29c05-ccab-4863-856a-13baa4f2564e)
 
@@ -121,8 +123,7 @@ Más allá del desarrollo técnico, este proyecto también tiene un objetivo edu
 ![image](https://github.com/user-attachments/assets/b03f924d-dbd8-47bc-a698-5e605b5d415b)
 
 4. se sube un video y se le asigna los XLM de cuando costara
-![image](https://github.com/user-attachments/assets/5fad03e0-3b8a-4d62-a199-72b693890005)
-
+ ![image](https://github.com/user-attachments/assets/5fad03e0-3b8a-4d62-a199-72b693890005)
 
   
 5. nos vamos en la parte de mostrar transacciones
@@ -131,14 +132,15 @@ Más allá del desarrollo técnico, este proyecto también tiene un objetivo edu
 
 6. nos muestra las transacciones que hemos hecho
 
-![image](https://github.com/user-attachments/assets/f15dc7dd-9d63-47b6-89af-4585f65f376c)
+ ![image](https://github.com/user-attachments/assets/f15dc7dd-9d63-47b6-89af-4585f65f376c)
 
 7. visualizamos otro video subido
-![image](https://github.com/user-attachments/assets/3f3ec1b8-56a0-4b7d-b0cc-8de514fd864d)
+
+ ![image](https://github.com/user-attachments/assets/3f3ec1b8-56a0-4b7d-b0cc-8de514fd864d)
 
 8. nos visualiza el video subido
 
-![image](https://github.com/user-attachments/assets/d3e8fc7f-8420-478a-9fea-d6c63f506f54)
+ ![image](https://github.com/user-attachments/assets/d3e8fc7f-8420-478a-9fea-d6c63f506f54)
 
 
 
