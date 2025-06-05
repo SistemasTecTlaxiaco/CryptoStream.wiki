@@ -109,9 +109,14 @@ Más allá del desarrollo técnico, este proyecto también tiene un objetivo edu
 ![image](https://github.com/user-attachments/assets/ce6dfa89-6bb7-4384-aa07-a87327c7ceb2)
 
 
+
+
+
+
+
 ## CONEXIÓN CON EL FRONTEND:
 
-1. A continuación empezamos por la conexión con freigther en javaScript
+1. A continuación empezamos por la conexión de freigther con stellar desde el frontend
   
 ![image](https://github.com/user-attachments/assets/97b1290a-386d-486e-af39-fd2215ec301c)
 
