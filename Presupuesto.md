@@ -40,7 +40,7 @@
 | 2 | Crear estructura base de componentes | Definir layout general (navbar, footer, vistas) | Frontend Dev | 4 h | $80 |
 | 3 | Desarrollar página principal (Home) | Mostrar contenido y recomendaciones | Frontend Dev | 6 h | $120 |
 | 4 | Crear página de perfil de usuario | Mostrar NFTs y tokens del usuario | Frontend Dev | 5 h | $100 |
-| 5 | Implementar sistema de inicio de sesión | Login con wallet (MetaMask) | Dev Full Stack | 4 h | $80 |
+| 5 | Implementar sistema de inicio de sesión | Login con wallet compatible con Stellar | Dev Full Stack | 4 h | $80 |
 | 6 | Integrar NFTs visualmente | Mostrar contenido tokenizado | Frontend Dev | 5 h | $100 |
 | 7 | Crear barra de navegación interactiva | Enlaces entre secciones de la app | Frontend Dev | 3 h | $60 |
 | 8 | Diseño responsive | Adaptar a pantallas móviles y tablets | Diseñador UI/UX | 6 h | $120 |
@@ -51,20 +51,20 @@
 
 ---
 
-## 🟥 FASE 3: Desarrollo del Backend y Blockchain (Semanas 5–6 — 4 al 15 de noviembre)
+## 🟥 FASE 3: Desarrollo del Backend con Soroban y Stellar (Semanas 5–6 — 4 al 15 de noviembre)
 
-**Objetivo:** Implementar la lógica, base de datos y contratos inteligentes.
+**Objetivo:** Implementar la lógica, almacenamiento y contratos inteligentes usando Soroban y Stellar.
 
 | Nº | Actividad | Descripción | Responsable | Tiempo Estimado | Costo |
 |----|------------|--------------|--------------|------------------|--------|
-| 1 | Diseñar arquitectura de datos | Definir cómo se almacenarán NFTs y usuarios | Backend Dev | 3 h | $60 |
-| 2 | Configurar IPFS o Pinata | Implementar almacenamiento descentralizado | Backend Dev | 5 h | $100 |
-| 3 | Crear contratos inteligentes (Solidity) | Propiedad y transferencia de contenido | Dev Blockchain | 8 h | $160 |
-| 4 | Probar despliegue de contratos | Validar en red de prueba (Rinkeby o Sepolia) | Dev Blockchain | 4 h | $80 |
+| 1 | Diseñar arquitectura de datos | Definir cómo se almacenarán NFTs, usuarios y tokens | Backend Dev | 3 h | $60 |
+| 2 | Configurar Stellar testnet | Preparar red de prueba para transacciones | Backend Dev | 5 h | $100 |
+| 3 | Crear contratos inteligentes en Soroban | Propiedad y transferencia de contenido | Dev Blockchain | 8 h | $160 |
+| 4 | Probar despliegue de contratos | Validar en Stellar testnet y Soroban | Dev Blockchain | 4 h | $80 |
 | 5 | Crear sistema de tokens de recompensa | Emisión y uso de tokens dentro de la app | Dev Blockchain | 6 h | $120 |
-| 6 | Implementar API para interacción | Conectar frontend y contratos | Backend Dev | 5 h | $100 |
-| 7 | Autenticación de usuarios | Validación con wallets Web3 | Backend Dev | 3 h | $60 |
-| 8 | Documentar endpoints y smart contracts | Guía técnica para integración | Dev Blockchain | 3 h | $60 |
+| 6 | Implementar API para interacción | Conectar frontend con Soroban y Stellar | Backend Dev | 5 h | $100 |
+| 7 | Autenticación de usuarios | Validación con wallets compatibles con Stellar | Backend Dev | 3 h | $60 |
+| 8 | Documentar endpoints y contratos | Guía técnica para integración | Dev Blockchain | 3 h | $60 |
 
 🕐 **Duración total:** 37 h  
 💰 **Costo estimado:** $740  
@@ -73,14 +73,14 @@
 
 ## 🟨 FASE 4: Pruebas y Seguridad (Semana 7 — 18 al 22 de noviembre)
 
-**Objetivo:** Garantizar que la plataforma sea segura y funcional.
+**Objetivo:** Garantizar que la plataforma sea segura y funcional con Soroban y Stellar.
 
 | Nº | Actividad | Descripción | Responsable | Tiempo Estimado | Costo |
 |----|------------|--------------|--------------|------------------|--------|
 | 1 | Pruebas unitarias del frontend | Verificar componentes de React | QA Tester | 3 h | $60 |
-| 2 | Pruebas funcionales del backend | Validar respuestas y tokens | QA Tester | 3 h | $60 |
-| 3 | Revisión de contratos inteligentes | Buscar vulnerabilidades | Dev Blockchain | 4 h | $80 |
-| 4 | Validación de rendimiento | Probar tiempos de carga | QA Tester | 2 h | $40 |
+| 2 | Pruebas funcionales del backend | Validar transacciones y tokens en Stellar | QA Tester | 3 h | $60 |
+| 3 | Revisión de contratos Soroban | Detectar vulnerabilidades | Dev Blockchain | 4 h | $80 |
+| 4 | Validación de rendimiento | Probar tiempos de carga y transacciones | QA Tester | 2 h | $40 |
 | 5 | Corrección de errores visuales | Ajustar detalles gráficos | Frontend Dev | 3 h | $60 |
 | 6 | Ajuste de flujo de recompensas | Comprobar que los tokens se emitan correctamente | Dev Blockchain | 3 h | $60 |
 | 7 | Pruebas de usabilidad con usuarios | Retroalimentación de experiencia | Diseñador + QA | 3 h | $60 |
@@ -101,8 +101,8 @@
 | 2 | Crear manual de usuario | Explicación sencilla de uso | Diseñador + Líder | 3 h | $60 |
 | 3 | Redactar BUDGET.md | Documento de costos y personal | Líder del Proyecto | 2 h | $40 |
 | 4 | Preparar README final | Información general del proyecto | Líder del Proyecto | 2 h | $40 |
-| 5 | Desplegar plataforma | Subir a GitHub Pages / IPFS | Dev Full Stack | 3 h | $60 |
-| 6 | Revisar consistencia de datos | Validar tokens, contenido y NFT | Backend Dev | 3 h | $60 |
+| 5 | Desplegar plataforma | Subir a GitHub Pages / Stellar testnet | Dev Full Stack | 3 h | $60 |
+| 6 | Revisar consistencia de datos | Validar tokens, contenido y NFTs | Backend Dev | 3 h | $60 |
 | 7 | Preparar presentación final | Diapositivas o demo del proyecto | Todo el equipo | 4 h | $80 |
 | 8 | Retroalimentación final | Revisión general y mejoras | Todo el equipo | 3 h | $60 |
 
@@ -117,7 +117,7 @@
 |------|--------------|----------------|--------|
 | Fase 1 – Planificación | 8 | 17 h | $340 |
 | Fase 2 – Frontend | 9 | 39 h | $780 |
-| Fase 3 – Backend | 8 | 37 h | $740 |
+| Fase 3 – Backend Soroban/Stellar | 8 | 37 h | $740 |
 | Fase 4 – Pruebas | 8 | 23 h | $460 |
 | Fase 5 – Entrega | 8 | 24 h | $480 |
 | **TOTAL GENERAL** | **41 actividades** | **140 h** | **$2,800 USD** |
@@ -125,4 +125,6 @@
 ---
 
 ## 🗓️ CRONOGRAMA GENERAL
+
+
 
