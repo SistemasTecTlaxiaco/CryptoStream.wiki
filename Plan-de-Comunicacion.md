@@ -57,12 +57,13 @@ quien se encargará de: - Enviar el informe semanal al profesor
 
 ## 1. Integrantes y Roles
 
-  Integrante   Rol
-  ------------ -----
-  Miembro 1    Rol
-  Miembro 2    Rol
-  Miembro 3    Rol
-  Miembro 4    Rol
+| Integrante | Rol |
+|------------|------|
+| Miembro 1 | Rol |
+| Miembro 2 | Rol |
+| Miembro 3 | Rol |
+| Miembro 4 | Rol |
+
 
 ## 2. Objetivo de la Semana
 
