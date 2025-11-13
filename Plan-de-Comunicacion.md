@@ -121,21 +121,13 @@ Observaciones generales del progreso o recomendaciones para el equipo.
 
 ## 📚 3. Herramientas de Colaboración
 
-  -----------------------------------------------------------------------------
-  Herramienta                 Uso              Justificación
-  --------------------------- ---------------- --------------------------------
-  **GitHub (Wiki, Issues,     Documentación,   Es la plataforma oficial del
-  Projects)**                 tareas, código   proyecto CryptoStream
+| Herramienta | Uso | Justificación |
+|-------------|-----|---------------|
+| **GitHub (Wiki, Issues, Projects)** | Documentación, tareas, código | Es la plataforma oficial del proyecto CryptoStream |
+| **Google Docs / Office 365** | Documentos colaborativos | Facilita escritura simultánea y control de versiones |
+| **WhatsApp / Teams / Slack** | Comunicación rápida | Permite coordinación inmediata |
+| **Zoom / Meet** | Reuniones y revisión semanal | Accesible y fácil de usar |
 
-  **Google Docs / Office      Documentos       Facilita escritura simultánea y
-  365**                       colaborativos    control de versiones
-
-  **WhatsApp / Teams /        Comunicación     Permite coordinación inmediata
-  Slack**                     rápida           
-
-  **Zoom / Meet**             Reuniones y      Accesible y fácil de usar
-                              revisión semanal 
-  -----------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 
