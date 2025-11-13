@@ -39,9 +39,9 @@ entorno profesional de comunicación con el profesor y otros equipos.
 ### **Responsable de Comunicaciones**
 
 El equipo designará un integrante como **responsable de comunicación**,
-quien se encargará de: - Enviar el informe semanal al profesor\
-- Programar reuniones\
-- Mantener actualizados los medios de colaboración\
+quien se encargará de: - Enviar el informe semanal al profesor
+- Programar reuniones
+- Mantener actualizados los medios de colaboración
 - Actuar como enlace con otros equipos
 
 ### **Etiqueta de Comunicación**
