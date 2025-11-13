@@ -13,8 +13,8 @@ entorno profesional de comunicación con el profesor y otros equipos.
 
 ### **Participantes**
 
--   Integrantes del equipo de desarrollo\
--   Profesor responsable del proyecto\
+-   Integrantes del equipo de desarrollo
+-   Profesor responsable del proyecto
 -   Otros equipos vinculados al proyecto (si aplica)
 
 ### **Medios de comunicación**
@@ -46,10 +46,10 @@ quien se encargará de: - Enviar el informe semanal al profesor\
 
 ### **Etiqueta de Comunicación**
 
--   Usar lenguaje claro y respetuoso\
--   Especificar asunto en los correos\
--   Enviar documentos en tiempo y forma\
--   Responder dentro de 24 horas en días hábiles\
+-   Usar lenguaje claro y respetuoso
+-   Especificar asunto en los correos
+-   Enviar documentos en tiempo y forma
+-   Responder dentro de 24 horas en días hábiles
 -   Mantener actualizadas las tareas en GitHub
 
 ------------------------------------------------------------------------
@@ -151,10 +151,10 @@ Observaciones generales del progreso o recomendaciones para el equipo.
 ## 🔗 5. Relación con el Proyecto CryptoStream
 
 El plan de comunicación permite coordinar y documentar los avances
-relacionados con: - Requisitos funcionales y no funcionales\
-- Arquitectura del sistema\
-- Diseño de módulos\
-- Gestión de riesgos\
+relacionados con: - Requisitos funcionales y no funcionales
+- Arquitectura del sistema
+- Diseño de módulos
+- Gestión de riesgos
 - Cronograma y entregables especificados en la wiki
 
 Esto garantiza que el desarrollo siga una estructura profesional y
