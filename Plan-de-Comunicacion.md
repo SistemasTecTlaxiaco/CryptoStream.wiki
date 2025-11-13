@@ -79,13 +79,10 @@ Descripción breve del objetivo principal de la semana.
 
 ## 3. Actividades Realizadas
 
-  -----------------------------------------------------------------------
-  Actividad        Responsable          Estado       Descripción
-  ---------------- -------------------- ------------ --------------------
-  Ejemplo: Definir Nombre               Completada   Se realizó el diseño
-  arquitectura                                       base del sistema...
+| Actividad | Responsable | Estado | Descripción |
+|----------|-------------|--------|-------------|
+| Ejemplo: Definir arquitectura | Nombre | Completada | Se realizó el diseño base del sistema... |
 
-  -----------------------------------------------------------------------
 
 ## 4. Resultados Obtenidos
 
