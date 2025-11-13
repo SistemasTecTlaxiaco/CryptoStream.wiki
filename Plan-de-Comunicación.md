@@ -110,7 +110,8 @@ El objetivo principal de esta semana es avanzar en el desarrollo del proyecto Cr
 
 ## 8. Comentarios Adicionales
 
-Observaciones generales del progreso o recomendaciones para el equipo.
+Durante esta semana el equipo mostró avances constantes en el desarrollo del proyecto CryptoStream. Se logró mantener una comunicación efectiva mediante los canales establecidos y se cumplieron la mayoría de las tareas programadas. Se recomienda continuar con la organización actual y reforzar la documentación en GitHub para asegurar que todos los integrantes cuenten con la misma información. Además, será importante priorizar la calidad del código y aplicar revisiones cruzadas
+
 
 ------------------------------------------------------------------------
 
