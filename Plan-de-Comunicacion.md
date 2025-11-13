@@ -49,20 +49,21 @@ quien se encargará de: - Enviar el informe semanal al profesor
 
 # 📄 Informe Semanal de Progreso
 
-**Proyecto:** CryptoStream\
-**Semana:** *\#*\
-**Fechas:** *dd/mm -- dd/mm*\
-**Equipo:** *Nombre del equipo*\
-**Responsable del informe:** *Nombre*
+**Proyecto:** CryptoStream  
+**Semana:** *2*  
+**Fechas:** *dd/mm -- dd/mm*  
+**Equipo:** *Equipo CryptoStream*  
+**Responsable del informe:** *Blanca Estela Valerio Rivero*  
 
 ## 1. Integrantes y Roles
 
 | Integrante | Rol |
 |------------|------|
-| Miembro 1 | Rol |
-| Miembro 2 | Rol |
-| Miembro 3 | Rol |
-| Miembro 4 | Rol |
+| Blanca Estela Valerio Rivero | Líder del Proyecto / Responsable de Comunicación |
+| Sandy Marissa García Santiago  | Documentación y Control de Calidad |
+| Jorge Luis Hernández Matra | Desarrollo y Soporte Técnico |
+| *Agregar más si aplica* | Rol |
+
 
 
 ## 2. Objetivo de la Semana
@@ -78,7 +79,8 @@ Descripción breve del objetivo principal de la semana.
 
 ## 4. Resultados Obtenidos
 
-Lista de resultados logrados y avance respecto al cronograma.
+- Lista de resultados logrados  
+- Avances respecto al cronograma 
 
 ## 5. Desviaciones o Incidencias
 
@@ -98,8 +100,8 @@ Lista de resultados logrados y avance respecto al cronograma.
 
 ## 7. Necesidades y Solicitudes
 
--   Apoyo requerido por parte del profesor\
--   Recursos o aclaraciones necesarias\
+-   Apoyo requerido por parte del profesor
+-   Recursos o aclaraciones necesarias
 -   Coordinación con otros equipos
 
 ## 8. Comentarios Adicionales
