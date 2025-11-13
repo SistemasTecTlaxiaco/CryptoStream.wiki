@@ -68,7 +68,8 @@ quien se encargará de: - Enviar el informe semanal al profesor
 
 ## 2. Objetivo de la Semana
 
-Descripción breve del objetivo principal de la semana.
+El objetivo principal de esta semana es avanzar en el desarrollo del proyecto CryptoStream mediante la planificación, organización y ejecución de las tareas clave asignadas al equipo. Se busca consolidar los avances técnicos, mejorar la estructura del sistema y asegurar que cada integrante cumpla con su rol para mantener un progreso continuo y alineado con los requerimientos del proyecto.
+
 
 ## 3. Actividades Realizadas
 
