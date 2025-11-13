@@ -17,24 +17,15 @@ entorno profesional de comunicación con el profesor y otros equipos.
 -   Profesor responsable del proyecto
 -   Otros equipos vinculados al proyecto (si aplica)
 
-### **Medios de comunicación**
+## Medios de comunicación
 
-  ------------------------------------------------------------------------------------
-  Medio                      Uso principal                   Frecuencia
-  -------------------------- ------------------------------- -------------------------
-  **WhatsApp / Teams /       Comunicación rápida entre       Diario
-  Slack**                    integrantes                     
+| Medio | Uso principal | Frecuencia |
+|-------|---------------|------------|
+| **WhatsApp / Teams / Slack** | Comunicación rápida entre integrantes | Diario |
+| **Correo institucional** | Envío de informes semanales, avisos formales | Semanal |
+| **Reuniones virtuales/presenciales** | Revisión de avances y planeación | Semanal |
+| **GitHub (Issues / Wiki / Projects)** | Gestión de tareas, documentación y control de versión | Diario |
 
-  **Correo institucional**   Envío de informes semanales,    Semanal
-                             avisos formales                 
-
-  **Reuniones                Revisión de avances y           Semanal
-  virtuales/presenciales**   planeación                      
-
-  **GitHub (Issues / Wiki /  Gestión de tareas,              Diario
-  Projects)**                documentación y control de      
-                             versión                         
-  ------------------------------------------------------------------------------------
 
 ### **Responsable de Comunicaciones**
 
