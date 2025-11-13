@@ -89,15 +89,17 @@ El objetivo principal de esta semana es avanzar en el desarrollo del proyecto Cr
 -   Problemas técnicos o de organización.
 -   Impacto en el calendario.
 
-## 6. Actividades para la Próxima Semana
 
-6. Actividades para la Próxima Semana
-Actividad | Responsable | Objetivo
-Diseñar el diagrama UML del módulo de autenticación | Nombre | Tener lista la documentación visual del flujo de inicio de sesión y manejo de usuarios.
-Implementar el prototipo de la interfaz principal | Nombre | Desarrollar la primera versión navegable de la plataforma CryptoStream.
-Integrar API de precios de criptomonedas | Nombre | Conectar el sistema con una API externa y mostrar datos en tiempo real.
-Crear la estructura inicial de la base de datos | Nombre | Definir y construir las tablas necesarias para usuarios, historial y favoritos.
-Preparar pruebas iniciales de funcionamiento | Nombre | Garantizar que los módulos creados operen correctamente y detectar posibles fallos.
+### 6. Actividades para la Próxima Semana
+
+| Actividad | Responsable | Objetivo |
+|----------|-------------|----------|
+| Diseñar el diagrama UML del módulo de autenticación | Nombre | Tener lista la documentación visual del flujo de inicio de sesión y manejo de usuarios. |
+| Implementar el prototipo de la interfaz principal | Nombre | Desarrollar la primera versión navegable de la plataforma CryptoStream. |
+| Integrar API de precios de criptomonedas | Nombre | Conectar el sistema con una API externa y mostrar datos en tiempo real. |
+| Crear la estructura inicial de la base de datos | Nombre | Definir y construir las tablas necesarias para usuarios, historial y favoritos. |
+| Preparar pruebas iniciales de funcionamiento | Nombre | Garantizar que los módulos creados operen correctamente y detectar posibles fallos. |
+
 
 
 ## 7. Necesidades y Solicitudes
