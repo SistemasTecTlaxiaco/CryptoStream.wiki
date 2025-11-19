@@ -44,8 +44,8 @@ quien se encargará de: - Enviar el informe semanal al profesor
 -   Mantener actualizadas las tareas en GitHub
 
 ------------------------------------------------------------------------
-
-## 🗂️ 2. Formato del Informe Semanal de Progreso
+ 
+## 2. Formato del Informe Semanal de Progreso
 
 # 📄 Informe Semanal de Progreso
 
